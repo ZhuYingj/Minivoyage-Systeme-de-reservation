@@ -14,6 +14,8 @@ Les gestionnaires peuvent :
 - Ajouter des commentaires aux offres
 - Calculer les statistiques de la base de données
 
+Les données proviennent des fichiers csv. fournis dans le projet.
+
 ## 🛠️ Technologies
 
 - **Langage**: C++
